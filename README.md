@@ -1,8 +1,12 @@
 # Slate Serif
 
+![Slate Serif type specimen showing the Paper & Slate logo, example characters and available weights](readme-banner.png)
+
 Editorial serif typography for long-form educational content and printable materials. Part of the Paper & Slate open type family.
 
 **Version 0.300 · 16 genuine faces · eight weights (200–900), upright and italic.**
+
+The quick brown fox jumps over the lazy dog.
 
 ## Download and install
 
