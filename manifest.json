@@ -1,0 +1,590 @@
+{
+  "family": "Slate Serif",
+  "version": "0.300",
+  "license": "OFL-1.1",
+  "faces": 16,
+  "formats": [
+    "ttf",
+    "otf",
+    "woff",
+    "woff2"
+  ],
+  "files": [
+    {
+      "path": "fonts/PaperSlateSlateSerif-Black.otf",
+      "sha256": "31a973327cc05eef3d3cf085802cfda571b3a9247f9dfb147e7038e5ac3983b1",
+      "bytes": 807972,
+      "style": "Black",
+      "weight": 900,
+      "italic": false,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Black.ttf",
+      "sha256": "7a6d1fdeed0d8cd95d94051226bd2841b8619fc78a91fac940a996fc63105f67",
+      "bytes": 481156,
+      "style": "Black",
+      "weight": 900,
+      "italic": false,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Black.woff",
+      "sha256": "c74a51bd851fe771629fb3c00161b9446f5264f45cac2311fb69915e1b89f556",
+      "bytes": 221492,
+      "style": "Black",
+      "weight": 900,
+      "italic": false,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Black.woff2",
+      "sha256": "50fce729949b2fa55ae17c151ea2e6123b6768043f5fd12c23ebff57517319a4",
+      "bytes": 156120,
+      "style": "Black",
+      "weight": 900,
+      "italic": false,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-BlackItalic.otf",
+      "sha256": "d8f0931d4cb4cfaae49fc68a2c42ea390ce701acba4eff41651140661c3624b5",
+      "bytes": 875668,
+      "style": "Black Italic",
+      "weight": 900,
+      "italic": true,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-BlackItalic.ttf",
+      "sha256": "9f3012937bf5df8ba71548b6e395f473320e6242fa6e70c3d19035051a8ee617",
+      "bytes": 499236,
+      "style": "Black Italic",
+      "weight": 900,
+      "italic": true,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-BlackItalic.woff",
+      "sha256": "281c6b948314da238254e87d0c4e184e8c329d7a5bc14291bec5099f46d3a72f",
+      "bytes": 245348,
+      "style": "Black Italic",
+      "weight": 900,
+      "italic": true,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-BlackItalic.woff2",
+      "sha256": "50ea7bedb4e2836a4de7ec3f19156807ce5bb67a5bcbef89434156663d7bf840",
+      "bytes": 174608,
+      "style": "Black Italic",
+      "weight": 900,
+      "italic": true,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Bold.otf",
+      "sha256": "1fd211f6c57d5c5b3aa131484e24026dd80f2cba1909cd53149a6c9149a09ce1",
+      "bytes": 807280,
+      "style": "Bold",
+      "weight": 700,
+      "italic": false,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Bold.ttf",
+      "sha256": "0f93e18e000316332df3f1e39e5a5d9f6bdd5b096a1a3604f4ad33e24164a33d",
+      "bytes": 480404,
+      "style": "Bold",
+      "weight": 700,
+      "italic": false,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Bold.woff",
+      "sha256": "08ac8d1a50c57c633e5216703d32cd51c34ea9076afbff013b37834349de9ec9",
+      "bytes": 226492,
+      "style": "Bold",
+      "weight": 700,
+      "italic": false,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Bold.woff2",
+      "sha256": "318894b24780c8e99c4a05ede2e27b7dff04045fee12dc724590e8d037d2cc3e",
+      "bytes": 160532,
+      "style": "Bold",
+      "weight": 700,
+      "italic": false,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-BoldItalic.otf",
+      "sha256": "327d0a4916503b9101053e0f09a1ff3f4f2c482dbd567f963717a744354c6afc",
+      "bytes": 874364,
+      "style": "Bold Italic",
+      "weight": 700,
+      "italic": true,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-BoldItalic.ttf",
+      "sha256": "1a15e46ac1b13e566c6d7bffd8024300add5969a7b532ee3957dd27fd39d6344",
+      "bytes": 497476,
+      "style": "Bold Italic",
+      "weight": 700,
+      "italic": true,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-BoldItalic.woff",
+      "sha256": "d6f7a7b545a8a5966537a47f123c8d5841499f9c7954e0d5cc290944d317b352",
+      "bytes": 237708,
+      "style": "Bold Italic",
+      "weight": 700,
+      "italic": true,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-BoldItalic.woff2",
+      "sha256": "18e27d0d46424ff093fb8534cf49d23611dd55d819aa8b42f5449b6f368ee85a",
+      "bytes": 166892,
+      "style": "Bold Italic",
+      "weight": 700,
+      "italic": true,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraBold.otf",
+      "sha256": "f7e3b1e5dcf282843c17fed2e04e1e45765841aa67b7c8af0a939a2bbd74316e",
+      "bytes": 808676,
+      "style": "ExtraBold",
+      "weight": 800,
+      "italic": false,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraBold.ttf",
+      "sha256": "714429ce337d56a1d44ae16ad874415029e8366a63f7e5ab5709d8237f52a173",
+      "bytes": 481532,
+      "style": "ExtraBold",
+      "weight": 800,
+      "italic": false,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraBold.woff",
+      "sha256": "257279fa4e56d72981c7b6bf419b1757cf30029a551a43f26ab318afb428fa06",
+      "bytes": 229996,
+      "style": "ExtraBold",
+      "weight": 800,
+      "italic": false,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraBold.woff2",
+      "sha256": "8ebbed1d9be87274334eaf7103f8506a68299edae20bed32b3df6b781792a21a",
+      "bytes": 164060,
+      "style": "ExtraBold",
+      "weight": 800,
+      "italic": false,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraBoldItalic.otf",
+      "sha256": "7030f41862d3c3b65437950fd8101e28a8e1e5ce18dc2b22769001cffa0bbefd",
+      "bytes": 876268,
+      "style": "ExtraBold Italic",
+      "weight": 800,
+      "italic": true,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraBoldItalic.ttf",
+      "sha256": "f271ba3e76027a13ae5b3c71953f962994c239d0f902af3756c8a840549b486a",
+      "bytes": 499584,
+      "style": "ExtraBold Italic",
+      "weight": 800,
+      "italic": true,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraBoldItalic.woff",
+      "sha256": "e66e0f65aecacd0d5dfe54d6fda72353177040cd2b6800fc89dbac8de5904a1c",
+      "bytes": 247880,
+      "style": "ExtraBold Italic",
+      "weight": 800,
+      "italic": true,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraBoldItalic.woff2",
+      "sha256": "14300e24fcc2e1ed426c280dc95e4335ace03974d8a8ebc2369ed8f7a6455fd0",
+      "bytes": 176488,
+      "style": "ExtraBold Italic",
+      "weight": 800,
+      "italic": true,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraLight.otf",
+      "sha256": "eb582bd7df3747eb7aebb3c2679a2eab2a6ef63a34d396ec0d50096964f12a98",
+      "bytes": 804940,
+      "style": "ExtraLight",
+      "weight": 200,
+      "italic": false,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraLight.ttf",
+      "sha256": "bb1b5d3496fa26d5fa829379de721715dd0111c010026ada4c4b6f2a5e38c8f1",
+      "bytes": 480264,
+      "style": "ExtraLight",
+      "weight": 200,
+      "italic": false,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraLight.woff",
+      "sha256": "2c3321687e7ae3520ade77b812708092495754709c7df99b36d91c54c53fd0e6",
+      "bytes": 223768,
+      "style": "ExtraLight",
+      "weight": 200,
+      "italic": false,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraLight.woff2",
+      "sha256": "5959a0baa52877e6cf9b8f69ac0fba000c1c165822ff7f6d8e35d4256b9b4610",
+      "bytes": 159176,
+      "style": "ExtraLight",
+      "weight": 200,
+      "italic": false,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraLightItalic.otf",
+      "sha256": "0d31267eb0ff1835e669dcb560a35676fc1028ede2acdafc9f90f58bd9936d6a",
+      "bytes": 876508,
+      "style": "ExtraLight Italic",
+      "weight": 200,
+      "italic": true,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraLightItalic.ttf",
+      "sha256": "b041464963f347058a5d2acd62ab2f8ef05c10602837cf9fbc80a6d0ffa6a946",
+      "bytes": 500756,
+      "style": "ExtraLight Italic",
+      "weight": 200,
+      "italic": true,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraLightItalic.woff",
+      "sha256": "c34c66c5d63da94c8bcc92c1b6abe6b70e54abba7c2d33cdead0796f2a12d303",
+      "bytes": 241640,
+      "style": "ExtraLight Italic",
+      "weight": 200,
+      "italic": true,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-ExtraLightItalic.woff2",
+      "sha256": "442feac9e1a324503ba50edfb3902b3c1ed274cf033517971c18cfeebbbb9361",
+      "bytes": 170000,
+      "style": "ExtraLight Italic",
+      "weight": 200,
+      "italic": true,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Italic.otf",
+      "sha256": "39a2b8cce6cced5ead97c8efdcad77abd69576ab9b3987666475d27cd69e0084",
+      "bytes": 873296,
+      "style": "Italic",
+      "weight": 400,
+      "italic": true,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Italic.ttf",
+      "sha256": "e2f812fb35ca3149bd8fea055438a9994ed4b84669bccaf7db0c8e23ceea5f7d",
+      "bytes": 497612,
+      "style": "Italic",
+      "weight": 400,
+      "italic": true,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Italic.woff",
+      "sha256": "e2cbace584a3acf2fb2d227a84f100fe89b24e49ed04121eda311353b625bba3",
+      "bytes": 233332,
+      "style": "Italic",
+      "weight": 400,
+      "italic": true,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Italic.woff2",
+      "sha256": "9f474421c5340ac707b9a9f07afad1860ac1c4a28e49605d15459b4a4f1d8336",
+      "bytes": 162884,
+      "style": "Italic",
+      "weight": 400,
+      "italic": true,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Light.otf",
+      "sha256": "f17ed5d1d7b4ab94aaf1b76c06e890b99a467bb371775280c039ffbfe4ed4d18",
+      "bytes": 805516,
+      "style": "Light",
+      "weight": 300,
+      "italic": false,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Light.ttf",
+      "sha256": "7b17cc91578d98789af57bfd16f7efc8b5ce6312d3a3991e5767b2e299f1eb73",
+      "bytes": 480400,
+      "style": "Light",
+      "weight": 300,
+      "italic": false,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Light.woff",
+      "sha256": "0e322cdf71733e761ec3d6549ad0a3bc5e425ff2040c833bb4dcdcdeb4c71cef",
+      "bytes": 226148,
+      "style": "Light",
+      "weight": 300,
+      "italic": false,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Light.woff2",
+      "sha256": "96b672fa80f886066f7262e1e29f639eb4305e1a390b63552987bd3890e8917e",
+      "bytes": 161100,
+      "style": "Light",
+      "weight": 300,
+      "italic": false,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-LightItalic.otf",
+      "sha256": "10a6bb290477244381f1122795230ed37ace6b0734bc324e11964e3c9350aa0a",
+      "bytes": 876040,
+      "style": "Light Italic",
+      "weight": 300,
+      "italic": true,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-LightItalic.ttf",
+      "sha256": "5dd6eff23915e7ebdb28b7a0ee11aa8b66677606c2052ff2e18d0bf35010b087",
+      "bytes": 500488,
+      "style": "Light Italic",
+      "weight": 300,
+      "italic": true,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-LightItalic.woff",
+      "sha256": "fb151d031a0e6319c47c0bbd2c98c7c0d334747771874ebba2e791b25d8f8716",
+      "bytes": 243864,
+      "style": "Light Italic",
+      "weight": 300,
+      "italic": true,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-LightItalic.woff2",
+      "sha256": "1b45469cf2b835b410f7f401948d2c7a0aa6ac5b818451248398b3372a74778d",
+      "bytes": 171812,
+      "style": "Light Italic",
+      "weight": 300,
+      "italic": true,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Medium.otf",
+      "sha256": "a3d82def171928b6de775bef7633178bd08edb7faf47938777baf48bb86ec6c0",
+      "bytes": 807580,
+      "style": "Medium",
+      "weight": 500,
+      "italic": false,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Medium.ttf",
+      "sha256": "39bfac2b3fa2beb420e83af396fc74c60072fe5e1d46d82b38a54e68198a15e8",
+      "bytes": 480876,
+      "style": "Medium",
+      "weight": 500,
+      "italic": false,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Medium.woff",
+      "sha256": "b6d5a158544313e720f3e7cec13b201843c32f04d4cdbfa711a4b2ccbaa823ee",
+      "bytes": 227448,
+      "style": "Medium",
+      "weight": 500,
+      "italic": false,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Medium.woff2",
+      "sha256": "3457aabae0ecac55ccdb10e1d37c650bff606d480b9cdc7259ad3b173d94e845",
+      "bytes": 161624,
+      "style": "Medium",
+      "weight": 500,
+      "italic": false,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-MediumItalic.otf",
+      "sha256": "1cc806d7be9d9fcaa01eb83a37aabc4c1435ae165521921f8e3c5c98820906e0",
+      "bytes": 875048,
+      "style": "Medium Italic",
+      "weight": 500,
+      "italic": true,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-MediumItalic.ttf",
+      "sha256": "02bd1b75e8bb2f7329686a04256cdf5301f5f88e4b8b79640f1b810cccd80c9f",
+      "bytes": 498924,
+      "style": "Medium Italic",
+      "weight": 500,
+      "italic": true,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-MediumItalic.woff",
+      "sha256": "be815c3b0828e375a344cd713c3973280ac57dd89c404fbf56b4665c1f8bb3ae",
+      "bytes": 242632,
+      "style": "Medium Italic",
+      "weight": 500,
+      "italic": true,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-MediumItalic.woff2",
+      "sha256": "4d95714a016d5eae3980ad21a39b07de4e53d9e28ec511d34c8cc97e2a183825",
+      "bytes": 171160,
+      "style": "Medium Italic",
+      "weight": 500,
+      "italic": true,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Regular.otf",
+      "sha256": "642e66ee1205b602871a6b093f92c371733c8a441b29da172f1add8021f43d35",
+      "bytes": 805572,
+      "style": "Regular",
+      "weight": 400,
+      "italic": false,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Regular.ttf",
+      "sha256": "ce4e346b71f64858fa30792cf410073b38a350a07eb576ff815865ae46a526e3",
+      "bytes": 479712,
+      "style": "Regular",
+      "weight": 400,
+      "italic": false,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Regular.woff",
+      "sha256": "4480304c3e5c8ef30b18c534a41c3b788233d2796a2cf0e89dbe682cc0054d9c",
+      "bytes": 216384,
+      "style": "Regular",
+      "weight": 400,
+      "italic": false,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-Regular.woff2",
+      "sha256": "228f039a8a60eca96d4de90af7153abcc47beac3d500b8a2256032b9940978ba",
+      "bytes": 152044,
+      "style": "Regular",
+      "weight": 400,
+      "italic": false,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-SemiBold.otf",
+      "sha256": "b2773a5291892f40cef3f87b0c41d6d80dc6386d802e5f4da4e820dc9080321e",
+      "bytes": 807392,
+      "style": "SemiBold",
+      "weight": 600,
+      "italic": false,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-SemiBold.ttf",
+      "sha256": "1b5acfc016bf08e70996861dbf43803b0d6d847620f127ebed2ff467900cbad8",
+      "bytes": 480796,
+      "style": "SemiBold",
+      "weight": 600,
+      "italic": false,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-SemiBold.woff",
+      "sha256": "d6358cb7b1c0427e6ded45c18f097bfcfbc2e2f13e727ef4ccda7730c1d9a6a4",
+      "bytes": 229172,
+      "style": "SemiBold",
+      "weight": 600,
+      "italic": false,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-SemiBold.woff2",
+      "sha256": "3e29490c4684c147e9a36150ed700e01d0b4708a662782bcadb542ddfd813859",
+      "bytes": 162892,
+      "style": "SemiBold",
+      "weight": 600,
+      "italic": false,
+      "format": "woff2"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-SemiBoldItalic.otf",
+      "sha256": "53ae5f930c670d70718a3f0f43af11d145343791fdb67024a1b6b7673a41c719",
+      "bytes": 875512,
+      "style": "SemiBold Italic",
+      "weight": 600,
+      "italic": true,
+      "format": "otf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-SemiBoldItalic.ttf",
+      "sha256": "d8473a11f97ee7b99fb69d3f94c2f5a2d55144f6d1fd321467371b863cd1ba39",
+      "bytes": 498944,
+      "style": "SemiBold Italic",
+      "weight": 600,
+      "italic": true,
+      "format": "ttf"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-SemiBoldItalic.woff",
+      "sha256": "5ab7416fcb17d6ff8e5708156a634222c4bcafed273448f2c36ca96f09099800",
+      "bytes": 243236,
+      "style": "SemiBold Italic",
+      "weight": 600,
+      "italic": true,
+      "format": "woff"
+    },
+    {
+      "path": "fonts/PaperSlateSlateSerif-SemiBoldItalic.woff2",
+      "sha256": "be6773f4b13e7f059d3ce2ca24c2c661e1bc74d22842929fb5ce90026b959557",
+      "bytes": 171496,
+      "style": "SemiBold Italic",
+      "weight": 600,
+      "italic": true,
+      "format": "woff2"
+    }
+  ]
+}
